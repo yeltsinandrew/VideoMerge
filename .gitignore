@@ -1,0 +1,8 @@
+# Local AI tool configs -- not part of the public distribution
+.claude/
+.claude-os/
+.opencode/
+
+# Internal planning docs -- kept private, not published alongside a
+# deliberately vague public README (see README's own design intent)
+agent-os/
