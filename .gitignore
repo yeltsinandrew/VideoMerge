@@ -6,3 +6,7 @@
 # Internal planning docs -- kept private, not published alongside a
 # deliberately vague public README (see README's own design intent)
 agent-os/
+
+# Release binaries live on GitHub Releases, not in the git tree -- this
+# folder is just local staging for whatever gets attached to a release.
+releases/
